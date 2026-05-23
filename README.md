@@ -170,7 +170,7 @@ prophet
 Raelin Weber
 Third-year Data Science Student
 
-- GitHub: github.com/yourusername
+- GitHub: github.com/raelinweber/walmart-sales-forecasting
 - LinkedIn: linkedin.com/in/ Raelin Weber
 - Email: Weberaelin17@gmail.com
 
